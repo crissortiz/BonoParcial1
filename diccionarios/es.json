@@ -1,0 +1,12 @@
+{
+    "products": {
+        "Title": "Personajes de Harry Potter",
+        "Description": "Explora el universo mágico de Harry Potter: un listado completo de personajes con su casa,especie y datos principales.",
+        "House": "Casa",
+        "Gender": "Genero",
+        "Wand": "Varita",
+        "Wood": "Madera",
+        "Core": "Nucleo",
+        "Length": "Longitud"
+    }
+}

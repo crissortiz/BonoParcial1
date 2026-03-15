@@ -1,0 +1,12 @@
+{
+    "products": {
+        "Title": "Harry Potter Characters",
+        "Description": "Explore the magical universe of Harry Potter: a complete list of characters with their house, species and main data.",
+        "House": "House",
+        "Gender": "Gender",
+        "Wand": "Wand",
+        "Wood": "Wood",
+        "Core": "Core",
+        "Length": "Length"
+    }
+}
